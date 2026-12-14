@@ -1,0 +1,6 @@
+data/
+correction/
+*.gz
+*.part
+.env
+__pycache__/
